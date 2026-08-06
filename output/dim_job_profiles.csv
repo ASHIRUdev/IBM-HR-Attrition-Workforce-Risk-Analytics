@@ -1,0 +1,47 @@
+department,job_role,education_field,job_profile_id
+Sales,Sales Executive,Life Sciences,JOB_101
+Research & Development,Research Scientist,Life Sciences,JOB_102
+Research & Development,Laboratory Technician,Other,JOB_103
+Research & Development,Laboratory Technician,Medical,JOB_104
+Research & Development,Laboratory Technician,Life Sciences,JOB_105
+Research & Development,Manufacturing Director,Life Sciences,JOB_106
+Research & Development,Healthcare Representative,Medical,JOB_107
+Sales,Manager,Life Sciences,JOB_108
+Research & Development,Manufacturing Director,Other,JOB_109
+Sales,Sales Representative,Life Sciences,JOB_110
+Research & Development,Research Director,Life Sciences,JOB_111
+Research & Development,Research Scientist,Medical,JOB_112
+Research & Development,Manager,Other,JOB_113
+Sales,Sales Executive,Marketing,JOB_114
+Sales,Manager,Marketing,JOB_115
+Research & Development,Healthcare Representative,Other,JOB_116
+Sales,Sales Representative,Technical Degree,JOB_117
+Sales,Sales Representative,Marketing,JOB_118
+Research & Development,Research Director,Technical Degree,JOB_119
+Research & Development,Laboratory Technician,Technical Degree,JOB_120
+Research & Development,Manufacturing Director,Medical,JOB_121
+Research & Development,Research Director,Medical,JOB_122
+Research & Development,Healthcare Representative,Technical Degree,JOB_123
+Research & Development,Manager,Medical,JOB_124
+Research & Development,Research Director,Other,JOB_125
+Human Resources,Human Resources,Medical,JOB_126
+Research & Development,Healthcare Representative,Life Sciences,JOB_127
+Sales,Sales Executive,Medical,JOB_128
+Sales,Sales Executive,Other,JOB_129
+Human Resources,Human Resources,Human Resources,JOB_130
+Research & Development,Research Scientist,Other,JOB_131
+Human Resources,Manager,Human Resources,JOB_132
+Sales,Sales Executive,Technical Degree,JOB_133
+Human Resources,Human Resources,Life Sciences,JOB_134
+Research & Development,Research Scientist,Technical Degree,JOB_135
+Research & Development,Manager,Life Sciences,JOB_136
+Research & Development,Manufacturing Director,Technical Degree,JOB_137
+Research & Development,Manager,Technical Degree,JOB_138
+Sales,Manager,Medical,JOB_139
+Sales,Manager,Technical Degree,JOB_140
+Sales,Sales Representative,Medical,JOB_141
+Human Resources,Human Resources,Technical Degree,JOB_142
+Human Resources,Manager,Medical,JOB_143
+Sales,Sales Representative,Other,JOB_144
+Human Resources,Manager,Life Sciences,JOB_145
+Human Resources,Human Resources,Other,JOB_146
